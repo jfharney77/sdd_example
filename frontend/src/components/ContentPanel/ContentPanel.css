@@ -1,0 +1,63 @@
+.content-panel {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px;
+  background: #fafafa;
+  position: relative;
+}
+
+.content-panel__placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  gap: 8px;
+  color: #aaa;
+  font-size: 1.1rem;
+}
+
+.content-panel__content {
+  max-width: 760px;
+  margin: 0 auto;
+  animation: fadeIn 0.25s ease;
+}
+
+.content-panel__content h1,
+.content-panel__content h2,
+.content-panel__content h3 { margin: 1rem 0 0.5rem; }
+
+.content-panel__content p { margin: 0.5rem 0; line-height: 1.6; }
+
+.content-panel__content ul,
+.content-panel__content ol { margin: 0.5rem 0 0.5rem 1.5rem; }
+
+.content-panel__content code {
+  background: #eee;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+.content-panel__message {
+  color: #555;
+  font-size: 1rem;
+}
+
+.content-panel__inject-btn {
+  margin-top: 24px;
+  padding: 8px 16px;
+  background: transparent;
+  border: 1px solid #1a1a2e;
+  color: #1a1a2e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.content-panel__inject-btn:hover { background: #1a1a2e; color: #fff; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
